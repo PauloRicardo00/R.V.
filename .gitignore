@@ -136,3 +136,12 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Pacotes baixados (nao subir para o repositorio publico)
+/mapa/
+/armas/
+/zombies/
+/[Aa]ssets/Jogo/Resources/Hospital/
+/[Aa]ssets/Jogo/Resources/Hospital.meta
+/[Aa]ssets/Jogo/Resources/Armas/
+/[Aa]ssets/Jogo/Resources/Armas.meta
